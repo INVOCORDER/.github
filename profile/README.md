@@ -1,25 +1,29 @@
 # INVOCORDER
 
-INVOCORDER builds the machine-action evidence substrate.
+INVOCORDER is the machine-action evidence substrate.
 
-Modern AI systems no longer only answer questions. They call tools, run commands, invoke MCP servers, operate browsers, trigger workflows, and modify real systems.
+## Organization runtime surface
 
-Those actions need evidence before they need interpretation.
+- `INVOCORDER/INVOCORDER` — executable recorder runtime
+- `INVOCORDER/CAPTURE-CONTRACT` — machine-readable capture contract
+- `INVOCORDER/EVIDENCE-SCHEMAS` — executable schema validator
+- `INVOCORDER/HOSTILE-FIXTURES` — hostile MCP, signed-bundle, and runtime corpus
+- `INVOCORDER/INTEGRATIONS` — runnable capture adapters
+- `INVOCORDER/.github` — organization control and status surface
 
-INVOCORDER defines the Capture Contract, Evidence Schemas, Hostile Fixtures, Integrations, and reference recorder for machine-initiated action.
+## Core rule
 
-Core rule:
+No machine action without a boundary record.
 
-No machine action without a boundary record.  
-No boundary record without an omission model.  
-No omission model without a replay bundle.  
-No replay bundle without hash-chain integrity.  
-No integrity claim without hostile fixtures.
+No unavailable capture condition without an omission record.
 
-INVOCORDER is not a firewall.  
-INVOCORDER is not an observability dashboard.  
-INVOCORDER is not a governance engine.  
-INVOCORDER is not a verifier.  
-INVOCORDER is not a SIEM.
+No replay bundle without hash-chain integrity.
 
-INVOCORDER records what crossed the boundary.
+No integrity claim without hostile execution.
+
+## Boundary
+
+INVOCORDER records machine-action boundary facts.
+
+It does not prove truth, safety, authorization, admissibility, legitimacy,
+external reality, or every future capability complete.

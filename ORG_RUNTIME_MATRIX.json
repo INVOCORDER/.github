@@ -1,0 +1,46 @@
+{
+  "object_type": "INVOCORDER_ORGANIZATION_RUNTIME_MATRIX",
+  "schema_version": "1.0.0",
+  "status": "INVOCORDER_ORGANIZATION_RUNTIME_SURFACE_IMPLEMENTED",
+  "repositories": [
+    {
+      "repository": "INVOCORDER/INVOCORDER",
+      "main_sha": "36a0015c431b557acd5f557ee870febd09b76bd8",
+      "status": "runtime-implemented"
+    },
+    {
+      "repository": "INVOCORDER/CAPTURE-CONTRACT",
+      "main_sha": "f6ee97f804b47425c2b6938311bfc1d1e9c85f24",
+      "status": "machine-readable-and-verified"
+    },
+    {
+      "repository": "INVOCORDER/EVIDENCE-SCHEMAS",
+      "main_sha": "f5f1838aeebfaba0777390afd8ffc592f40e1f81",
+      "status": "executable-validator"
+    },
+    {
+      "repository": "INVOCORDER/HOSTILE-FIXTURES",
+      "main_sha": "fc8e2c37d6dce58b42e3ad1463fd130df2fe34c3",
+      "status": "runtime-hostile-corpus"
+    },
+    {
+      "repository": "INVOCORDER/INTEGRATIONS",
+      "main_sha": "a545ce9d43c00e3e94bbeb8aa091f75565a9be14",
+      "status": "runnable-integrations"
+    },
+    {
+      "repository": "INVOCORDER/.github",
+      "main_sha": "b181a396046f91cc53da1107aefc35b6f8045831",
+      "status": "organization-control-surface"
+    }
+  ],
+  "required_repository_count": 6,
+  "non_claims": {
+    "proves_truth": false,
+    "proves_safety": false,
+    "proves_authorization": false,
+    "proves_admissibility": false,
+    "proves_external_reality": false,
+    "proves_every_future_capability_complete": false
+  }
+}
